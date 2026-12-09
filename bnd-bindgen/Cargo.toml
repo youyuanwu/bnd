@@ -28,7 +28,7 @@ path = "vendored/windows-bindgen/src/lib.rs"
 
 [dependencies]
 windows-default = { version = "0.102", default-features = false }
-windows-metadata = { version = "0.102", default-features = false }
+windows-metadata = { version = "0.100", default-features = false }
 proc-macro2 = { version = "1", default-features = false }
 quote = { version = "1", default-features = false }
 

@@ -11,7 +11,7 @@ package.license = "MIT"
 simple-impl = { path = "tests/simple-impl" }
 tempfile = "3"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-windows-metadata = "0.102"
+windows-metadata = "0.100"
 
 # Crate in this repo.
 bnd-macros = { path = "bnd-macros", version = "0.0.6" }

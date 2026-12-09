@@ -6,7 +6,7 @@ publish = false
 
 [build-dependencies]
 windows-clang = { package = "bnd-clang", path = "../../bnd-clang" }
-windows-rdl = { version = "0.102", default-features = false }
+windows-rdl = { version = "0.100", default-features = false }
 windows-bindgen = { package = "bnd-bindgen", path = "../../bnd-bindgen" }
 simple-impl.workspace = true
 
