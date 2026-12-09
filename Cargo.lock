@@ -23,8 +23,8 @@ version = "0.0.8"
 dependencies = [
  "proc-macro2",
  "quote",
- "windows-default",
- "windows-link 0.100.0",
+ "windows-default 0.102.1",
+ "windows-link 0.101.0",
  "windows-metadata",
 ]
 
@@ -37,7 +37,7 @@ dependencies = [
  "quote",
  "syn 3.0.10",
  "tempfile",
- "windows-default",
+ "windows-default 0.102.1",
  "windows-metadata",
  "windows-rdl",
  "windows-threading",
@@ -433,6 +433,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d4882bb065b03115aa8891d44d076bbe843d286d8bfd0b55caaa4b049141a712"
 
 [[package]]
+name = "windows-default"
+version = "0.102.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "647413398b9a677ab6a4b532c5d7ccbbaa4b67b32c144a57d439af83b7e86c1f"
+
+[[package]]
 name = "windows-link"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -440,9 +446,9 @@ checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
 
 [[package]]
 name = "windows-link"
-version = "0.100.0"
+version = "0.101.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9b39de7c7fe78858b0144c50c3fc000bab3be17d5e9b85b1053871693c7f7415"
+checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
 
 [[package]]
 name = "windows-metadata"
@@ -459,7 +465,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
- "windows-default",
+ "windows-default 0.100.0",
  "windows-metadata",
 ]
 
@@ -474,9 +480,9 @@ dependencies = [
 
 [[package]]
 name = "windows-threading"
-version = "0.100.0"
+version = "0.101.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cff005f1c94bffb9b073230837d3448d0e0ba3cf11c34b6f1f7d4c3875eded09"
+checksum = "4e1e41d72a0564ebe2cbb9487ed918acfc71d541683b84816a424dc3c7939592"
 dependencies = [
- "windows-link 0.100.0",
+ "windows-link 0.101.0",
 ]

@@ -27,13 +27,13 @@ name = "windows_bindgen"
 path = "vendored/windows-bindgen/src/lib.rs"
 
 [dependencies]
-windows-default = { version = "0.100", default-features = false }
+windows-default = { version = "0.102", default-features = false }
 windows-metadata = { version = "0.100", default-features = false }
 proc-macro2 = { version = "1", default-features = false }
 quote = { version = "1", default-features = false }
 
 [dev-dependencies]
-windows-link = { version = "0.100", default-features = false }
+windows-link = { version = "0.101", default-features = false }
 
 [package.metadata.docs.rs]
 targets = []
