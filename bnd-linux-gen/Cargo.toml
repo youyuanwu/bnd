@@ -13,7 +13,7 @@ bnd-clang = { path = "../bnd-clang" }
 bnd-bindgen = { path = "../bnd-bindgen" }
 tempfile.workspace = true
 tracing-subscriber.workspace = true
-windows-rdl = { version = "0.100", default-features = false }
+windows-rdl = { version = "0.102", default-features = false }
 windows-metadata.workspace = true
 
 [dev-dependencies]
